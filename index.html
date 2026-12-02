@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kevin Diakité — Ingénieur Data &amp; IA</title>
+<meta name="description" content="Portfolio de Kevin Diakité, ingénieur Data & IA à Lyon. Pipelines, modèles de scoring et agents LLM en production pour Orange Côte d'Ivoire." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+<meta name="apple-mobile-web-app-title" content="Kevin Diakité" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kevin Diakité — Ingénieur Data &amp; IA" />
+<meta property="og:description" content="Pipelines, scoring et agents LLM en production. Portfolio de Kevin Diakité, ingénieur Data & IA à Lyon." />
+<meta property="og:locale" content="fr_FR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:url" content="https://kevsastroboy.github.io/" />
+<meta property="og:image" content="https://kevsastroboy.github.io/assets/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="750" />
+<meta property="og:image:alt" content="Kevin Diakité — ingénieur Data & IA" />
+<meta name="twitter:image" content="https://kevsastroboy.github.io/assets/img/og.jpg" />
+
+<link rel="canonical" href="https://kevsastroboy.github.io/" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Aller au contenu</a>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" aria-label="Kevin Diakité — retour en haut">
+      <span class="brand-icon" aria-hidden="true">KD</span>
+      <span class="brand-text">
+        <span class="brand-name">Kevin Diakité</span>
+        <span class="brand-sub">Data &amp; IA</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">À propos</a>
+      <a href="#work" class="nav-link" data-section="work" data-i18n="nav.work">Projets</a>
+      <a href="#journey" class="nav-link" data-section="journey" data-i18n="nav.journey">Parcours</a>
+      <a href="#stack" class="nav-link" data-section="stack" data-i18n="nav.stack">Stack</a>
+      <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="seg" id="langToggle" type="button" aria-label="Switch to English">
+        <span class="seg-thumb" aria-hidden="true"></span>
+        <span class="seg-opt" data-lang="fr" aria-hidden="true">FR</span>
+        <span class="seg-opt" data-lang="en" aria-hidden="true">EN</span>
+      </button>
+      <a href="#contact" class="btn btn-blue btn-sm nav-cta" data-i18n="nav.cta">Me contacter</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="wrap mobile-inner">
+    <p class="mobile-title" data-i18n="nav.menuTitle">Navigation</p>
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <a href="#about"><span data-i18n="nav.about">À propos</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#work"><span data-i18n="nav.work">Projets</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#journey"><span data-i18n="nav.journey">Parcours</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#stack"><span data-i18n="nav.stack">Stack</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#contact"><span data-i18n="nav.contact">Contact</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </nav>
+
+    <p class="mobile-title mobile-title--second" data-i18n="nav.menuContact">Me retrouver</p>
+    <div class="mobile-extra">
+      <a href="mailto:diakiteabdulkarim094@gmail.com">diakiteabdulkarim094@gmail.com</a>
+      <a href="https://www.linkedin.com/in/abdul-karim-kevin-diakite-105a28252" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/KevsAstroboy" target="_blank" rel="noopener">GitHub</a>
+      <a href="tel:+33771475081">+33 7 71 47 50 81</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Disponible · stage ou alternance 2027</span>
+          </span>
+
+          <h1 class="hero-name reveal" style="--d:.06s">Kevin Diakité</h1>
+
+          <p class="hero-role reveal" style="--d:.1s">
+            <span data-i18n="hero.role">Ingénieur Data &amp; IA</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="hero-loc">Lyon, France</span>
+          </p>
+
+          <p class="hero-lead reveal" style="--d:.14s">
+            <strong data-i18n="hero.leadStrong">Je livre des systèmes, pas des notebooks.</strong>
+            <span data-i18n="hero.lead">Pipelines, modèles de scoring et agents LLM en production — trois ans chez Synelia pour Orange Côte d’Ivoire, aujourd’hui en MSc Big Data &amp; IA à Epitech Lyon.</span>
+          </p>
+
+          <div class="hero-actions reveal" style="--d:.18s">
+            <a href="#work" class="btn btn-blue">
+              <span data-i18n="hero.ctaWork">Voir mes projets</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="assets/cv/kevin-diakite-data-scientist.pdf" target="_blank" rel="noopener" class="btn btn-gray">
+              <span data-i18n="hero.ctaCv">Télécharger le CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="widgets reveal" style="--d:.22s" aria-label="Résultats clés" data-i18n-aria="hero.metrics">
+          <div class="widget widget--blue">
+            <div class="widget-top">
+              <span class="widget-label" data-i18n="w1.label">Qualité de prédiction</span>
+              <span class="widget-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l4-5 3 3 5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div>
+              <span class="widget-value">97 %</span>
+              <span class="widget-sub" data-i18n="w1.sub">R² 0,97 · 1M+ lignes</span>
+            </div>
+          </div>
+
+          <div class="widget widget--green">
+            <div class="widget-top">
+              <span class="widget-label" data-i18n="w2.label">Temps de diagnostic</span>
+              <span class="widget-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div>
+              <span class="widget-value">−90 %</span>
+              <span class="widget-sub" data-i18n="w2.sub">15–40 min → &lt; 2 min</span>
+            </div>
+          </div>
+
+          <div class="widget widget--purple">
+            <div class="widget-top">
+              <span class="widget-label" data-i18n="w3.label">Endpoints Nyuman</span>
+              <span class="widget-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 15 15 9M8 11l-2 2a4 4 0 0 0 6 6l2-2M16 13l2-2a4 4 0 0 0-6-6l-2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <div>
+              <span class="widget-value">65</span>
+              <span class="widget-sub" data-i18n="w3.sub">d’autres API depuis</span>
+            </div>
+          </div>
+
+          <div class="widget widget--orange">
+            <div class="widget-top">
+              <span class="widget-label" data-i18n="w4.label">Paiements suivis</span>
+              <span class="widget-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+            </div>
+            <div>
+              <span class="widget-value">1 Md</span>
+              <span class="widget-sub" data-i18n="w4.sub">FCFA ≈ 1,5 M€ · S1 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-strip reveal" style="--d:.26s">
+        <span class="strip-label" data-i18n="hero.expLabel">Expérience</span>
+        <div class="strip-item"><b>Orange Côte d’Ivoire</b><span>2023 — 2026</span></div>
+        <div class="strip-item"><b>Nyuman</b><span>2025 —</span></div>
+        <div class="strip-item"><b>Epitech Lyon</b><span>2026 — 2028</span></div>
+        <a class="strip-link" href="#journey"><span data-i18n="hero.expLink">Parcours complet</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="kicker" data-i18n="about.kicker">À propos</span>
+        <h2 class="h2" data-i18n="about.title">Ingénieur, pas seulement data scientist.</h2>
+      </header>
+
+      <div class="about-grid">
+        <div class="prose reveal" style="--d:.06s">
+          <p class="prose-lead" data-i18n="about.p1">Je pars de données mal structurées et je livre des systèmes que les équipes utilisent vraiment. Chez Synelia, pour Orange Côte d’Ivoire, mes contrôles SQL couvrent 80 % de la base clients et mon agent de diagnostic a réduit de 90 % le temps d’analyse des incidents.</p>
+          <p data-i18n="about.p2">Mon terrain de jeu : les pipelines, les modèles et les agents qui doivent tourner demain matin. J’aime le moment où une métrique cesse d’être un chiffre et devient une décision.</p>
+          <p data-i18n="about.p3">Basé à Villeurbanne, mobile partout en France. Français natif, anglais professionnel.</p>
+          <a href="#contact" class="text-link" data-i18n="about.cta">Travaillons ensemble</a>
+        </div>
+
+        <aside class="profile-card card reveal" style="--d:.12s">
+          <div class="profile-top">
+            <span class="avatar" aria-hidden="true">KD</span>
+            <div>
+              <h3>Kevin Diakité</h3>
+              <p data-i18n="about.role">Ingénieur Data &amp; IA</p>
+            </div>
+          </div>
+          <dl class="info-list">
+            <div><dt data-i18n="about.locLabel">Localisation</dt><dd data-i18n="about.loc">Villeurbanne, France</dd></div>
+            <div><dt data-i18n="about.langLabel">Langues</dt><dd data-i18n="about.lang">Français, anglais</dd></div>
+            <div><dt data-i18n="about.searchLabel">Recherche</dt><dd data-i18n="about.search">Stage ou alternance</dd></div>
+            <div><dt data-i18n="about.availLabel">Disponibilité</dt><dd data-i18n="about.avail">2027</dd></div>
+          </dl>
+          <div class="profile-stats">
+            <div><b data-count="3">0</b><span data-i18n="about.stat1">ans d’expérience</span></div>
+            <div><b data-count="97">0</b><span data-i18n="about.stat2">% de qualité (R²)</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="kicker" data-i18n="work.kicker">Projets sélectionnés</span>
+        <h2 class="h2" data-i18n="work.title">Des projets qui tournent, pas des démos.</h2>
+      </header>
+
+      <div class="project-grid">
+        <!-- Fibre -->
+        <article class="project card reveal" style="--d:.04s" data-project="fibre" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="project-head">
+            <span class="app-icon app-icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.1"/><circle cx="18" cy="6" r="2.1"/><circle cx="12" cy="18" r="2.1"/><path d="M7.7 7.7 10.9 16M16.3 7.7 13.1 16M8.1 6h7.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div class="project-id">
+              <span class="project-org"><span data-i18n="p1.context">Orange Côte d’Ivoire</span> · 2026</span>
+              <h3 data-i18n="p1.title">Agent de diagnostic fibre</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <p class="project-desc" data-i18n="p1.desc">Un agent qui enchaîne les appels d’outils, classe chaque incident par cause racine et bascule sur un repli déterministe si le LLM échoue.</p>
+          <div class="project-metrics">
+            <div><b>−90 %</b><span data-i18n="p1.m1">temps de diagnostic</span></div>
+            <div><b>85 %</b><span data-i18n="p1.m2">incidents anticipés</span></div>
+          </div>
+        </article>
+
+        <!-- Scoring -->
+        <article class="project card reveal" style="--d:.08s" data-project="scoring" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="project-head">
+            <span class="app-icon app-icon--green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m7 15 4-5 3 3 5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div class="project-id">
+              <span class="project-org"><span data-i18n="p2.context">Ma Box Orange</span> · 2026</span>
+              <h3 data-i18n="p2.title">Scoring du prix d’intervention</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <p class="project-desc" data-i18n="p2.desc">Modèle de régression intégré à l’application Ma Box Orange, validé par validation croisée sur plus d’un million de lignes.</p>
+          <div class="project-metrics">
+            <div><b>R² 97 %</b><span data-i18n="p2.m1">vs 51 % baseline</span></div>
+            <div><b>1 Md FCFA</b><span data-i18n="p2.m2">paiements S1 2026</span></div>
+          </div>
+        </article>
+
+        <!-- Nyuman -->
+        <article class="project card reveal" style="--d:.12s" data-project="nyuman" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="project-head">
+            <span class="app-icon app-icon--purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12l-1.1 11H7.1L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <div class="project-id">
+              <span class="project-org"><span data-i18n="p3.context">Nyuman</span> · 2025 —</span>
+              <h3 data-i18n="p3.title">Marketplace clients / coiffeuses</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <p class="project-desc" data-i18n="p3.desc">Architecture backend et 65 endpoints pour une marketplace en production : paiements, notifications, réservations.</p>
+          <div class="project-metrics">
+            <div><b>65</b><span data-i18n="p3.m1">endpoints livrés</span></div>
+            <div><b>100</b><span data-i18n="p3.m2">réservations le 1er mois</span></div>
+          </div>
+        </article>
+
+        <!-- Citiz -->
+        <article class="project card reveal" style="--d:.16s" data-project="citiz" tabindex="0" role="button" aria-haspopup="dialog">
+          <div class="project-head">
+            <span class="app-icon app-icon--orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 21 6-6a8.5 8.5 0 1 0-12 0l6 6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <div class="project-id">
+              <span class="project-org"><span data-i18n="p4.context">Epitech Lyon</span> · 2026</span>
+              <h3 data-i18n="p4.title">Citiz Helper — pipeline Médaillon</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+          <p class="project-desc" data-i18n="p4.desc">Pipeline Bronze / Silver / Gold sur 4 sources ouvertes, pour scorer 8 032 sites candidats et simuler 10 scénarios d’implantation.</p>
+          <div class="project-metrics">
+            <div><b>8 032</b><span data-i18n="p4.m1">sites scorés</span></div>
+            <div><b>4</b><span data-i18n="p4.m2">sources ouvertes</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more reveal">
+        <div class="more-head">
+          <h3 data-i18n="work.moreTitle">Et aussi</h3>
+          <span data-i18n="work.moreNote">livrés, testés, documentés</span>
+        </div>
+        <div class="list card">
+          <div class="list-row">
+            <span class="list-year">2026</span>
+            <span class="list-name">MySyndic <em data-i18n="work.m1">— gestion de copropriété</em></span>
+            <span class="list-tech">Next.js 15 · NestJS · Prisma</span>
+          </div>
+          <div class="list-row">
+            <span class="list-year">2026</span>
+            <span class="list-name">Afiya <em data-i18n="work.m2">— télémédecine, hackathon AWS</em></span>
+            <span class="list-tech">Workflows · 3 LLM · Audit</span>
+          </div>
+          <div class="list-row">
+            <span class="list-year">2026</span>
+            <span class="list-name">Africa Future Festival <em data-i18n="work.m3">— application du festival</em></span>
+            <span class="list-tech">Monorepo · Docker Compose</span>
+          </div>
+          <div class="list-row">
+            <span class="list-year">2023</span>
+            <span class="list-name">Nids-de-poule <em data-i18n="work.m4">— détection par vision</em></span>
+            <span class="list-tech">GCP · 85 % d’exactitude</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="section" id="journey">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="kicker" data-i18n="journey.kicker">Parcours</span>
+        <h2 class="h2" data-i18n="journey.title">Trois ans à livrer, et ça continue.</h2>
+      </header>
+
+      <div class="journey-grid">
+        <div class="reveal" style="--d:.04s">
+          <h3 class="group-title" data-i18n="journey.exp">Expérience</h3>
+          <div class="group card">
+            <article class="exp-row">
+              <span class="exp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 7V5.5A2.5 2.5 0 0 1 11.5 3h1A2.5 2.5 0 0 1 15 5.5V7M3 12h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <div class="exp-body">
+                <div class="exp-top">
+                  <h4 data-i18n="journey.j1role">Responsable produit &amp; technique</h4>
+                  <span class="exp-date">2025 — <span data-i18n="journey.now">aujourd’hui</span></span>
+                </div>
+                <p class="exp-org">Nyuman · <span data-i18n="journey.j1place">Lyon / remote</span></p>
+                <ul class="bullets">
+                  <li data-i18n="journey.j1b1">Architecture backend (FastAPI, PostgreSQL, Redis) et 65 endpoints d’une marketplace déployée avec GitHub Actions.</li>
+                  <li data-i18n="journey.j1b2">Paiements Paystack, notifications, parcours complet de la recherche à la réservation.</li>
+                  <li data-i18n="journey.j1b3">20+ prestataires et 100 réservations dès le premier mois.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="exp-row">
+              <span class="exp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m7 15 4-5 3 3 5-8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div class="exp-body">
+                <div class="exp-top">
+                  <h4 data-i18n="journey.j2role">Ingénieur Data &amp; IA — freelance</h4>
+                  <span class="exp-date">2023 — 2026</span>
+                </div>
+                <p class="exp-org">Synelia Group · <span data-i18n="journey.j2place">Orange Côte d’Ivoire, Abidjan / remote</span></p>
+                <ul class="bullets">
+                  <li data-i18n="journey.j2b1">Scoring du prix d’une intervention : R² de 97 % contre 51 % pour la règle en place, sur plus d’un million de lignes.</li>
+                  <li data-i18n="journey.j2b2">Agent de diagnostic fibre (Mastra, Kafka, Elasticsearch) : diagnostic de 15–40 min à moins de 2 min.</li>
+                  <li data-i18n="journey.j2b3">Contrôles SQL quotidiens sur 80 % de la base clients, 35 % de comptes mal configurés détectés.</li>
+                  <li data-i18n="journey.j2b4">Consolidation de 4 sources clients, de 30 s à 10 s, avec schéma commun et contrôles de cohérence.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="journey-side">
+          <div class="reveal" style="--d:.08s">
+            <h3 class="group-title" data-i18n="journey.edu">Formation</h3>
+            <div class="group card">
+              <div class="edu-row">
+                <span class="exp-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11.5V17c0 1 2.2 2.5 5 2.5s5-1.5 5-2.5v-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+                <div class="edu-body">
+                  <div class="exp-top">
+                    <h4>MSc Big Data &amp; IA</h4>
+                    <span class="exp-date">2026 — 2028</span>
+                  </div>
+                  <p class="exp-org">Epitech Lyon</p>
+                  <span class="tag tag--blue" data-i18n="journey.edu1tag">En cours</span>
+                </div>
+              </div>
+              <div class="edu-row">
+                <span class="exp-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11.5V17c0 1 2.2 2.5 5 2.5s5-1.5 5-2.5v-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+                <div class="edu-body">
+                  <div class="exp-top">
+                    <h4 data-i18n="journey.edu2">Licence Informatique — Génie Logiciel</h4>
+                    <span class="exp-date">2021 — 2023</span>
+                  </div>
+                  <p class="exp-org">IIT · Grand-Bassam</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="--d:.12s">
+            <h3 class="group-title" data-i18n="journey.lang">Langues</h3>
+            <div class="group card">
+              <div class="kv-row"><span data-i18n="journey.fr">Français</span><b data-i18n="journey.frLevel">Natif</b></div>
+              <div class="kv-row"><span data-i18n="journey.en">Anglais</span><b data-i18n="journey.enLevel">Professionnel</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STACK ============ -->
+  <section class="section" id="stack">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <span class="kicker" data-i18n="stack.kicker">Stack</span>
+        <h2 class="h2" data-i18n="stack.title">Les outils changent. La rigueur reste.</h2>
+      </header>
+
+      <div class="stack-grid">
+        <div class="stack-card card reveal" style="--d:.04s">
+          <div class="stack-head">
+            <span class="app-icon app-icon--blue app-icon--sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.3 6.3l2.8 2.8M14.9 14.9l2.8 2.8M17.7 6.3l-2.8 2.8M9.1 14.9l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3 data-i18n="stack.g1">Data &amp; IA</h3>
+          </div>
+          <p data-i18n="stack.g1d">Pipelines, modélisation et agents qui doivent tenir en production.</p>
+          <div class="chips">
+            <span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>Kafka</span><span>Elasticsearch</span><span>RAG</span><span>LLM</span><span>Mastra</span>
+          </div>
+        </div>
+
+        <div class="stack-card card reveal" style="--d:.08s">
+          <div class="stack-head">
+            <span class="app-icon app-icon--purple app-icon--sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="stack.g2">Backend &amp; Frontend</h3>
+          </div>
+          <p data-i18n="stack.g2d">Des interfaces et des API qui vont vite, ensemble.</p>
+          <div class="chips">
+            <span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>NestJS</span><span>FastAPI</span><span>Node.js</span><span>Prisma</span><span>Tailwind</span><span>WebSocket</span>
+          </div>
+        </div>
+
+        <div class="stack-card card reveal" style="--d:.12s">
+          <div class="stack-head">
+            <span class="app-icon app-icon--orange app-icon--sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 18H6.5a3.5 3.5 0 0 1-.4-7A5.5 5.5 0 0 1 17 9.5a4.25 4.25 0 0 1 .5 8.5H17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 15h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3 data-i18n="stack.g3">Infra &amp; Cloud</h3>
+          </div>
+          <p data-i18n="stack.g3d">Le déploiement fait partie du produit.</p>
+          <div class="chips">
+            <span>Docker</span><span>GCP</span><span>AWS</span><span>Azure</span><span>Terraform</span><span>Ansible</span><span>GitHub Actions</span><span>GitLab CI</span><span>PostgreSQL</span><span>Redis</span>
+          </div>
+        </div>
+
+        <div class="stack-card card reveal" style="--d:.16s">
+          <div class="stack-head">
+            <span class="app-icon app-icon--green app-icon--sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="stack.g4">Pratiques</h3>
+          </div>
+          <p data-i18n="stack.g4d">La partie invisible qui évite les régressions.</p>
+          <div class="chips">
+            <span data-i18n="stack.t1">Tests unitaires</span><span data-i18n="stack.t2">Revues de code</span><span>CI/CD</span><span data-i18n="stack.t3">Documentation</span><span data-i18n="stack.t4">Agile</span><span data-i18n="stack.t5">Cadrage métier</span><span>Monitoring</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact card reveal">
+        <div class="contact-main">
+          <span class="kicker" data-i18n="contact.kicker">Contact</span>
+          <h2 class="contact-title">
+            <span data-i18n="contact.titleA">Un problème à résoudre ?</span>
+            <span data-i18n="contact.titleB">Parlons-en.</span>
+          </h2>
+          <p class="contact-lead" data-i18n="contact.lead">Je cherche un stage ou une alternance à Lyon ou Paris — et je réponds vite.</p>
+
+          <div class="contact-actions">
+            <a href="mailto:diakiteabdulkarim094@gmail.com" class="btn btn-blue">
+              <span data-i18n="contact.email">Écrire un email</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="btn btn-gray" id="copyEmail" type="button" data-email="diakiteabdulkarim094@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h11v11H8zM5 16V5h11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="contact.copy">Copier l’email</span>
+            </button>
+          </div>
+
+          <a class="email-link" href="mailto:diakiteabdulkarim094@gmail.com">diakiteabdulkarim094@gmail.com</a>
+        </div>
+
+        <div class="contact-side">
+          <div class="contact-list card-2">
+            <a class="link-row" href="https://www.linkedin.com/in/abdul-karim-kevin-diakite-105a28252" target="_blank" rel="noopener">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45Z"/></svg>
+              </span>
+              <span>LinkedIn</span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="link-row" href="https://github.com/KevsAstroboy" target="_blank" rel="noopener">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
+              </span>
+              <span>GitHub</span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="link-row" href="tel:+33771475081">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5 5.7 2 2 0 0 1 7 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <span>+33 7 71 47 50 81</span>
+              <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="cv-block">
+            <div class="cv-head">
+              <span data-i18n="contact.cvTitle">CV</span>
+              <span class="cv-note" data-i18n="contact.cvNote">Choisir une version</span>
+            </div>
+            <div class="cv-grid">
+              <a href="assets/cv/kevin-diakite-data-engineer.pdf" target="_blank" rel="noopener">Data Engineer</a>
+              <a href="assets/cv/kevin-diakite-data-scientist.pdf" target="_blank" rel="noopener">Data Scientist</a>
+              <a href="assets/cv/kevin-diakite-fullstack-ia.pdf" target="_blank" rel="noopener">Fullstack &amp; IA</a>
+              <a href="assets/cv/kevin-diakite-data-scientist-risque.pdf" target="_blank" rel="noopener">Scoring &amp; Risque</a>
+              <a href="assets/cv/kevin-diakite-data-engineer-alternance.pdf" target="_blank" rel="noopener" class="cv-wide">Data Engineer — alternance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">© <span id="year">2026</span> Kevin Diakité</span>
+    <span class="footer-note" data-i18n="footer.note">Conçu à Lyon · Sans framework</span>
+    <a href="#top" class="footer-top" data-i18n="footer.top">Retour en haut</a>
+  </div>
+</footer>
+
+<!-- ============ PROJECT SHEET ============ -->
+<dialog class="sheet" id="projectModal" aria-labelledby="modalTitle" aria-describedby="modalContext">
+  <div class="sheet-inner">
+    <span class="sheet-grabber" aria-hidden="true"></span>
+    <div class="sheet-head">
+      <span class="app-icon app-icon--blue" id="modalIcon" aria-hidden="true"></span>
+      <div class="sheet-id">
+        <span class="sheet-eyebrow" id="modalEyebrow"></span>
+        <h3 class="sheet-title" id="modalTitle"></h3>
+        <p class="sheet-role" id="modalRole"></p>
+      </div>
+      <button class="sheet-close" id="modalClose" type="button" aria-label="Fermer" data-i18n-aria="modal.close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="sheet-body">
+      <section><h4 data-i18n="modal.context">Contexte</h4><p id="modalContext"></p></section>
+      <section><h4 data-i18n="modal.approach">Ce que j’ai fait</h4><p id="modalApproach"></p></section>
+      <section><h4 data-i18n="modal.result">Résultat</h4><p id="modalResult"></p></section>
+      <div class="chips" id="modalTags"></div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kevin Diakité",
+  "jobTitle": "Ingénieur Data & IA",
+  "email": "mailto:diakiteabdulkarim094@gmail.com",
+  "telephone": "+33771475081",
+  "address": { "@type": "PostalAddress", "addressLocality": "Villeurbanne", "addressRegion": "Auvergne-Rhône-Alpes", "addressCountry": "FR" },
+  "sameAs": [
+    "https://www.linkedin.com/in/abdul-karim-kevin-diakite-105a28252",
+    "https://github.com/KevsAstroboy"
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Epitech Lyon" },
+    { "@type": "CollegeOrUniversity", "name": "Institut Ivoirien de Technologie" }
+  ],
+  "knowsAbout": ["Data Engineering", "Machine Learning", "LLM", "RAG", "Python", "Next.js", "NestJS"]
+}
+</script>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
