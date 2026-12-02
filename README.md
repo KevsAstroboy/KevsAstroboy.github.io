@@ -6,6 +6,8 @@ clair / sombre automatique.
 
 Site statique **sans framework ni build** : HTML, CSS et JavaScript natifs.
 
+**En ligne : https://kevsastroboy.github.io/**
+
 ![Aperçu du portfolio](assets/img/og.jpg)
 
 ## Lancer le site
@@ -21,7 +23,13 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
-## Déployer
+## Déploiement actuel
+
+- Site : https://kevsastroboy.github.io/
+- Dépôt : https://github.com/KevsAstroboy/KevsAstroboy.github.io
+- Chaque `git push` sur `main` republie automatiquement le site via GitHub Pages.
+
+## Déployer ailleurs
 
 Le dossier est prêt à être déposé tel quel.
 
