@@ -240,14 +240,15 @@
 
       <div class="project-grid">
         <!-- Fibre -->
-        <article class="project card reveal" style="--d:.04s" data-project="fibre" tabindex="0" role="button" aria-haspopup="dialog">
+        <article class="project card reveal" style="--d:.04s" data-project="fibre">
+          <button class="project-hit" type="button" aria-haspopup="dialog" aria-labelledby="project-title-fibre"></button>
           <div class="project-head">
             <span class="app-icon app-icon--blue" aria-hidden="true">
               <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.1"/><circle cx="18" cy="6" r="2.1"/><circle cx="12" cy="18" r="2.1"/><path d="M7.7 7.7 10.9 16M16.3 7.7 13.1 16M8.1 6h7.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
             </span>
             <div class="project-id">
               <span class="project-org"><span data-i18n="p1.context">Orange Côte d’Ivoire</span> · 2026</span>
-              <h3 data-i18n="p1.title">Agent de diagnostic fibre</h3>
+              <h3 id="project-title-fibre" data-i18n="p1.title">Agent de diagnostic fibre</h3>
             </div>
             <span class="arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -261,14 +262,15 @@
         </article>
 
         <!-- Scoring -->
-        <article class="project card reveal" style="--d:.08s" data-project="scoring" tabindex="0" role="button" aria-haspopup="dialog">
+        <article class="project card reveal" style="--d:.08s" data-project="scoring">
+          <button class="project-hit" type="button" aria-haspopup="dialog" aria-labelledby="project-title-scoring"></button>
           <div class="project-head">
             <span class="app-icon app-icon--green" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m7 15 4-5 3 3 5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
             <div class="project-id">
               <span class="project-org"><span data-i18n="p2.context">Ma Box Orange</span> · 2026</span>
-              <h3 data-i18n="p2.title">Scoring du prix d’intervention</h3>
+              <h3 id="project-title-scoring" data-i18n="p2.title">Scoring du prix d’intervention</h3>
             </div>
             <span class="arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -282,14 +284,20 @@
         </article>
 
         <!-- Nyuman -->
-        <article class="project card reveal" style="--d:.12s" data-project="nyuman" tabindex="0" role="button" aria-haspopup="dialog">
+        <article class="project card reveal" style="--d:.12s" data-project="nyuman">
+          <button class="project-hit" type="button" aria-haspopup="dialog" aria-labelledby="project-title-nyuman"></button>
           <div class="project-head">
             <span class="app-icon app-icon--purple" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M6 8h12l-1.1 11H7.1L6 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </span>
             <div class="project-id">
               <span class="project-org"><span data-i18n="p3.context">Nyuman</span> · 2025 —</span>
-              <h3 data-i18n="p3.title">Marketplace clients / coiffeuses</h3>
+              <h3 id="project-title-nyuman" data-i18n="p3.title">Marketplace clients / coiffeuses</h3>
+              <a class="project-link" href="https://nyuman.app" target="_blank" rel="noopener">
+                <span class="live-dot" aria-hidden="true"></span>
+                nyuman.app
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
             </div>
             <span class="arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -303,14 +311,15 @@
         </article>
 
         <!-- Citiz -->
-        <article class="project card reveal" style="--d:.16s" data-project="citiz" tabindex="0" role="button" aria-haspopup="dialog">
+        <article class="project card reveal" style="--d:.16s" data-project="citiz">
+          <button class="project-hit" type="button" aria-haspopup="dialog" aria-labelledby="project-title-citiz"></button>
           <div class="project-head">
             <span class="app-icon app-icon--orange" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m12 21 6-6a8.5 8.5 0 1 0-12 0l6 6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
             </span>
             <div class="project-id">
               <span class="project-org"><span data-i18n="p4.context">Epitech Lyon</span> · 2026</span>
-              <h3 data-i18n="p4.title">Citiz Helper — pipeline Médaillon</h3>
+              <h3 id="project-title-citiz" data-i18n="p4.title">Citiz Helper — pipeline Médaillon</h3>
             </div>
             <span class="arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>

@@ -608,13 +608,8 @@
 
   $$('.project').forEach((card) => {
     const id = card.dataset.project;
-    card.addEventListener('click', () => openProject(id));
-    card.addEventListener('keydown', (event) => {
-      if (event.key === 'Enter' || event.key === ' ') {
-        event.preventDefault();
-        openProject(id);
-      }
-    });
+    const hit = card.querySelector('.project-hit');
+    if (hit) hit.addEventListener('click', () => openProject(id));
   });
 
   modalClose?.addEventListener('click', closeProject);
