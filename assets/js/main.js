@@ -255,6 +255,7 @@
     'modal.approach': 'Ce que j’ai fait',
     'modal.result': 'Résultat',
     'modal.close': 'Fermer',
+    'modal.visit': 'Voir le site',
     'toast.copied': 'Email copié',
     'toast.failed': 'Copie impossible — sélectionnez l’email'
   };
@@ -400,6 +401,7 @@
     'modal.approach': 'What I did',
     'modal.result': 'Outcome',
     'modal.close': 'Close',
+    'modal.visit': 'Visit website',
     'toast.copied': 'Email copied',
     'toast.failed': 'Copy failed — select the email'
   };
@@ -503,6 +505,8 @@
       context: { fr: 'Nyuman', en: 'Nyuman' },
       title: { fr: 'Marketplace clients / coiffeuses', en: 'Clients / stylists marketplace' },
       role: { fr: 'Responsable produit & technique', en: 'Product & technical lead' },
+      url: 'https://nyuman.app',
+      urlLabel: 'nyuman.app',
       contextText: {
         fr: 'Une marketplace qui connecte clients et coiffeuses, de la recherche au paiement.',
         en: 'A marketplace connecting clients and stylists, from search to payment.'
@@ -568,6 +572,17 @@
       span.textContent = tag;
       tags.appendChild(span);
     });
+
+    const link = $('#modalLink');
+    if (link) {
+      if (project.url) {
+        link.href = project.url;
+        $('#modalLinkText').textContent = `${dictionaries[lang]['modal.visit']} · ${project.urlLabel}`;
+        link.hidden = false;
+      } else {
+        link.hidden = true;
+      }
+    }
 
     $$('[data-i18n]', modal).forEach((el) => {
       const value = dictionaries[lang][el.dataset.i18n];
